@@ -13,7 +13,8 @@ It is easy to run this application. First you should login to your Linux Machine
 
 5.Press Enter to create your local clone.
 
-$ git clone https://github.com/zparizadz/adjust_bash_task.git
+> $ git clone https://github.com/zparizadz/adjust_bash_task.git
 > Cloning into `adjust_bash_task`...
 > remote: Counting objects: 2, done.
+
 
