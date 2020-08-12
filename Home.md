@@ -3,7 +3,7 @@ It is easy to run this application. First you should login to your Linux Machine
 
 1.On GitHub, navigate to the main page of the repository.
 2.Above the list of files, click  Code.
-![Download Code Image](https://docs.github.com/assets/images/help/repository/code-button.png)
+![Download Code Image](https://docs.github.com/assets/images/help/repository/code-button.png) \n
 3.Open Git Bash.
 4.Change the current working directory to the location where you want the cloned directory.
 5.Press Enter to create your local clone.
