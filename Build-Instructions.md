@@ -30,6 +30,7 @@ drwxr-xr-x 3 root root 4096 Aug 13 17:45 .
 
 
 drwx------ 8 root root 4096 Aug 13 17:44 ..
+
 drwxr-xr-x 8 root root 4096 Aug 13 17:45 .git
 
 -rw-r--r-- 1 root root  553 Aug 13 17:45 prj
